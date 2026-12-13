@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.env
+*.pt
+*.onnx
+*.sqlite*
+*.mp4
+*.mov
+*.MOV
+*.avi
+data/
+runs/
